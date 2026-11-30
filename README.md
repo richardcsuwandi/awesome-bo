@@ -293,6 +293,11 @@ Pointer papers and domain lists. New application papers that only use BO should 
 
 Unreviewed method papers (Bayesian optimization is the contribution). Capped at 20, newest first. After peer review, open a PR to move an entry into the matching Papers section. Application papers are dropped on sight.
 
+- [Bayesian optimization on amortized search space](https://arxiv.org/abs/2611.26459) - 2026.
+- [HapBO: Harnessed $α$-$π$ Bayesian Optimization via Expert Natural Language Priors](https://arxiv.org/abs/2611.25100) - 2026.
+- [LLM-Assisted Multi-Fidelity Bayesian Optimization: Fusing Expert Knowledge with Numerical Data](https://arxiv.org/abs/2611.24377) - 2026.
+- [MOBO-CAPS: Multi-Objective Bayesian Optimization with Cardinality-Aware Pareto Selection](https://arxiv.org/abs/2611.19999) - 2026.
+- [STaSBO: LLM-Guided Strategy Planning and Configuration Selection for Bayesian Optimization](https://arxiv.org/abs/2611.19214) - 2026.
 - [Efficient Knowledge Transfer in Federated Bayesian Optimization through Neural Network Surrogates](https://arxiv.org/abs/2611.15707) - 2026.
 - [SciSelect-Gym: An Environment and Benchmark for Active Learning and Bayesian Optimization Configuration Selection](https://arxiv.org/abs/2611.15154) - 2026.
 - [Investigating Composite Modeling in Multi-Objective Bayesian Optimization for Scientific Design](https://arxiv.org/abs/2611.13565) - 2026.
@@ -308,11 +313,6 @@ Unreviewed method papers (Bayesian optimization is the contribution). Capped at 
 - [Acquisition for Spherical-Linear Bayesian Optimization on the Cube](https://arxiv.org/abs/2610.32628) - 2026.
 - [Fast Bayesian Optimization Through Linear Models](https://arxiv.org/abs/2610.29580) - 2026.
 - [Acquisition Function-Guided Generation for Bayesian Optimization over Discrete Spaces](https://arxiv.org/abs/2610.22763) - 2026.
-- [FGSS-BO: Feedback-Guided Hypothesis Management for LLM-Based Bayesian Optimization](https://arxiv.org/abs/2610.21246) - 2026.
-- [How Low Can You Go: Fine-Tuning LLMs with Bayesian Optimization (LlMBO)](https://arxiv.org/abs/2610.18504) - 2026.
-- [Bayesian Optimization of CVaR with Unknown Hyperparameters](https://arxiv.org/abs/2610.18306) - 2026.
-- [Generative Models as Adaptive Trust Regions for Discrete Bayesian Optimisation](https://arxiv.org/abs/2610.16992) - 2026.
-- [Understanding Hidden Spatial Preferences in Bayesian Optimization](https://arxiv.org/abs/2610.14696) - 2026.
 
 
 ## Contributing
