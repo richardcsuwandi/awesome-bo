@@ -4,12 +4,10 @@ Recent preprints found on arXiv, newest first. After peer review, please open a 
 
 - [LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization](https://arxiv.org/abs/2612.06880) - 2026.
 - [Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery](https://arxiv.org/abs/2612.06661) - 2026.
-- [NMPC Tuning: A runtime-aware Bayesian Optimisation Approach](https://arxiv.org/abs/2612.03889) - 2026.
 - [Optimistic Predicate Logic: Rethinking Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2612.02926) - 2026.
 - [DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search](https://arxiv.org/abs/2612.02673) - 2026.
 - [Random forest-guided trust-region Bayesian optimisation for constrained structural design in mixed-variable, conditional design spaces](https://arxiv.org/abs/2612.00459) - 2026.
 - [Expert-Guided Bayesian Optimization for Sustainable Protein Design](https://arxiv.org/abs/2611.40257) - 2026.
-- [Quantum Architecture Search for Quantum Convolutional Neural Networks Using Double Deep Q-Networks and Bayesian Optimization](https://arxiv.org/abs/2611.39879) - 2026.
 - [Comments on "Surrogate Modeling for Bayesian Optimization Beyond a Single Gaussian Process"](https://arxiv.org/abs/2611.37423) - 2026.
 - [A Fused Gaussian Process Bandit Framework for Multi-Fidelity Bayesian Optimization](https://arxiv.org/abs/2611.32092) - 2026.
 - [Bayesian Optimization for Inhomogeneous Functions via Locally Adaptive Kernels](https://arxiv.org/abs/2611.30653) - 2026.
