@@ -254,6 +254,7 @@ The LLM is the optimizer (no GP), or it occupies one slot in a BO loop. CAKE is 
 - [LassoBench](https://github.com/ksehic/LassoBench) - High-dimensional weighted-Lasso HPO.
 - [COCO / BBOB](https://github.com/numbbo/coco) - Noiseless and noisy black-box testbeds used beyond BO.
 - [Bayesmark](https://github.com/uber/bayesmark) - Scoring harness for comparing BO libraries on ML models.
+- [safe-bo-robot-tuning](https://github.com/dgh19981102-max/safe-bo-robot-tuning) - Simulation benchmark and from-scratch GP implementation of Safe BO and Contextual Safe BO for 6-gain robot-arm PID tuning under payload shifts.
 
 ## Applications
 
