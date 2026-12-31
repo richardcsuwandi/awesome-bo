@@ -293,23 +293,26 @@ Pointer papers and domain lists. New application papers that only use BO should 
 
 Unreviewed method papers (Bayesian optimization is the contribution). Capped at 20, newest first. After peer review, open a PR to move an entry into the matching Papers section. Application papers are dropped on sight.
 
+- [Probabilistic Robust Multi-Objective Bayesian Optimization via Path-wise Risk Measures of the Realized Front](https://arxiv.org/abs/2612.39133) - 2026.
+- [Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design](https://arxiv.org/abs/2612.37870) - 2026.
+- [Bayesian optimization of synthesis trees without offline pretraining](https://arxiv.org/abs/2612.34604) - 2026.
+- [A Frequentist Analysis of Convergence and Regret in Local Bayesian Optimization](https://arxiv.org/abs/2612.31563) - 2026.
+- [BATON: Constrained Bayesian Optimization for Calibrating Adaptive Trials](https://arxiv.org/abs/2612.31524) - 2026.
+- [Feedback-Controlled Step-Size Damping for Lower Confidence Bound Bayesian Optimization](https://arxiv.org/abs/2612.29036) - 2026.
+- [Don't Put All Your Trust in One Bucket: Support-Preserving LLM-Guided Restarts for High-Dimensional Bayesian Optimization](https://arxiv.org/abs/2612.28041) - 2026.
+- [Tabular foundation models for multi-objective Bayesian optimization in materials design](https://arxiv.org/abs/2612.27987) - 2026.
+- [Q-MORBO-Mix: A Hybrid Quantum-Classical, GPU-Accelerated Framework for High-Dimensional, Low-Data, Mixed-Variable Multi-Objective Bayesian Optimization](https://arxiv.org/abs/2612.26494) - 2026.
+- [FMA-guided uncertainty-aware Bayesian optimization for nonlinear dynamics optimization](https://arxiv.org/abs/2612.23844) - 2026.
+- [Optuna GPSampler: Fast yet High-Performing Gaussian Process-Based Bayesian Optimization](https://arxiv.org/abs/2612.21793) - 2026.
 - [Causal Bayesian Optimization with Mechanism-Adaptive Kernel Ensembles](https://arxiv.org/abs/2612.21483) - 2026.
 - [Bayesian Optimisation: Which Constraints Matter?](https://arxiv.org/abs/2612.21232) - 2026.
 - [Replication-Free Risk-Averse Bayesian Optimization via Disentangled Uncertainty Learning](https://arxiv.org/abs/2612.20809) - 2026.
 - [Risk-Sensitive Bayesian Optimization with Unknown Random Covariates](https://arxiv.org/abs/2612.19606) - 2026.
 - [TRACE: LLM-Orchestrated Bayesian Optimization for Analog Circuit Sizing](https://arxiv.org/abs/2612.19229) - 2026.
 - [Traveling Light: A Bayesian Optimization Layer for Parallel Experimental Design](https://arxiv.org/abs/2612.18909) - 2026.
+- [Role of sidewall secondary electron emission in narrow-gap gas breakdown: Calibrating yields with Bayesian optimization](https://arxiv.org/abs/2612.18896) - 2026.
 - [Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation](https://arxiv.org/abs/2612.17688) - 2026.
-- [BOING: Optimizing Bayesian Optimization with Information Geometry](https://arxiv.org/abs/2612.15950) - 2026.
-- [Bias-aware Bayesian Optimization for Bilevel Learning in Inverse Problems](https://arxiv.org/abs/2612.15004) - 2026.
-- [TIPBO: TabPFN-Informed Priors for High-Dimensional Bayesian Optimization](https://arxiv.org/abs/2612.14220) - 2026.
-- [BayesianAgent: Guiding Agentic Evolution with Bayesian Optimization](https://arxiv.org/abs/2612.12718) - 2026.
-- [Non-Myopic Multi-Fidelity Bayesian Optimization via Direct Regret Optimization](https://arxiv.org/abs/2612.11493) - 2026.
-- [SKIP-BO: Structural knowledge-informed priors with a kernel ensemble for constrained Bayesian optimization](https://arxiv.org/abs/2612.09521) - 2026.
-- [When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization](https://arxiv.org/abs/2612.08735) - 2026.
-- [LIMBO: LLM-Guided Interpretable Mechanism-Calibrated Bayesian Optimization](https://arxiv.org/abs/2612.06880) - 2026.
-- [Literature-Grounded Bayesian Optimization for Sample-Efficient Molecular and Materials Discovery](https://arxiv.org/abs/2612.06661) - 2026.
-- [NMPC Tuning: A runtime-aware Bayesian Optimisation Approach](https://arxiv.org/abs/2612.03889) - 2026.
+- [Bayesian Optimization for Tea Brewing](https://arxiv.org/abs/2612.16419) - 2026.
 
 
 ## Contributing
